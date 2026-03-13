@@ -2,29 +2,29 @@
 
 BullsEye AI, piyasa verilerini, teknik göstergeleri ve haber duyarlılığını bir araya getirerek yatırımcılara bilimsel modellere dayalı stratejiler sunan otonom bir finansal ajan dashboard'udur.
 
-![BullsEye AI Terminal](C:\Users\berka\.gemini\antigravity\brain\9ab645fd-40ec-4d42-a113-9de2946238b3\final_terminal_1773443351411.png)
+![BullsEye AI Terminal](assets/terminal.png)
 
 ## 🚀 Öne Çıkan Özellikler
 
 ### 📊 Profesyonel Teknik Terminal
 Candlestick grafikler, EMA 9/21, Bollinger Bantları ve Hacim (Volume) analizi ile tam teşekküllü teknik görünüm. Barlar fiyat yönüne göre otomatik renk alır.
 
-![Teknik Analiz](C:\Users\berka\.gemini\antigravity\brain\9ab645fd-40ec-4d42-a113-9de2946238b3\final_terminal_1773443351411.png)
+![Teknik Analiz](assets/terminal.png)
 
 ### 🧠 Monte Carlo Projeksiyonu & Ajan Analizi
 Geometric Brownian Motion (GBM) algoritmasını kullanarak varlığın son 30 günlük volatilitesine dayalı 100 farklı gelecek senaryosu ve yapay zeka tarafından sentezlenen stratejik yol haritası.
 
-![Monte Carlo ve Analiz](C:\Users\berka\.gemini\antigravity\brain\9ab645fd-40ec-4d42-a113-9de2946238b3\final_strategist_1773443359383.png)
+![Monte Carlo ve Analiz](assets/strategist.png)
 
 ### ⚡ Hızlı Özet ve Metrikler
 Anlık fiyat değişimleri, RSI durumu ve duyarlılık skorları ile piyasa nabzını saniyeler içinde ölçün.
 
-![Metrikler](C:\Users\berka\.gemini\antigravity\brain\9ab645fd-40ec-4d42-a113-9de2946238b3\final_metrics_1773443341713.png)
+![Metrikler](assets/metrics.png)
 
 ### 🔔 Haber Akışı
 Piyasayı etkileyen önemli gelişmeleri anlık olarak takip edin.
 
-![Haber Akışı](C:\Users\berka\.gemini\antigravity\brain\9ab645fd-40ec-4d42-a113-9de2946238b3\final_news_feed_1773443456054.png)
+![Haber Akışı](assets/news.png)
 
 ## 🏗️ Teknik Mimari
 
