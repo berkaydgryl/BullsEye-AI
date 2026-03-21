@@ -60,8 +60,8 @@ Projeyi yerelinizde çalıştırmak için:
 
 1. Depoyu klonlayın:
    ```bash
-   git clone https://github.com/users/BullsEyeAI.git
-   cd BullsEyeAI
+   git clone https://github.com/berkaydgryl/BullsEye-AI.git
+   cd BullsEye-AI
    ```
 
 2. Sanal ortam oluşturun ve bağımlılıkları yükleyin:
