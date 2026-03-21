@@ -67,7 +67,8 @@ Projeyi yerelinizde çalıştırmak için:
 2. Sanal ortam oluşturun ve bağımlılıkları yükleyin:
    ```bash
    python -m venv venv
-   source venv/bin/activate  # Windows: venv\Scripts\activate
+   .\venv\Scripts\Activate.ps1
+   Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser *Eğer "Digital Signature" veya "Execution Policy" (Çalıştırma Politikası) hatası alırsan, terminale önce şunu yazıp onaylaman, sonra tekrar aktif etmeyi denemen gerekebilir:
    pip install -r requirements.txt
    ```
 
